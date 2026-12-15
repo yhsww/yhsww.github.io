@@ -8,7 +8,7 @@ Computer Science student at UECE, working across software engineering, applicati
 
 ## Featured project
 
-### [Juice Shop Execution](https://github.com/yhsww/juice-shop-execution)
+### [Juice Shop Scenario Runner](https://github.com/yhsww/juice-shop-scenario-runner)
 
 Functional tests of OWASP Juice Shop, run end to end in the real interface with Playwright.
 
