@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="header.svg" alt="Yhasmin S. — desenvolvedora backend e full stack" width="100%">
+</p>
+
 # Yhasmin S.
 
 Software developer and Computer Science student at UECE (Fortaleza, Brazil). I build backend and full-stack applications in Java and Python, automate tests, and care about security from the start. I like projects where the result can be verified.
