@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yhasmin S. | Portfólio</title>
+<meta name="description" content="Estudante de Ciência da Computação na UECE e estagiária no GESAD. Python, Java, testes automatizados e segurança de agentes de IA.">
+<style>
+:root{--bg:#0d1117;--card:#161b22;--line:#30363d;--text:#e6edf3;--muted:#8b949e;--red:#ff5a5a;--wine:#7f1d1d}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 -apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+a{color:var(--red);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:960px;margin:0 auto;padding:0 24px}
+.mono{font-family:"Fira Code","JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
+header.hero{background:linear-gradient(135deg,#0d1117 0%,#2a1015 55%,var(--wine) 100%);border-bottom:1px solid var(--line);padding:84px 0 64px;text-align:center}
+.hero h1{font-size:clamp(2.4rem,7vw,3.6rem);margin:0 0 6px;letter-spacing:-.02em}
+.hero .sub{color:#cfd6dd;margin:0 0 20px}
+.typing{height:1.6em;color:var(--red);font-size:1.1rem}
+.cursor{display:inline-block;width:.6ch;background:var(--red);margin-left:2px;animation:blink 1s steps(1) infinite}
+@keyframes blink{50%{opacity:0}}
+.badges{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:26px}
+.badge{display:inline-flex;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;font-weight:700;border-radius:3px;overflow:hidden}
+.badge span{padding:5px 9px;background:#555}.badge b{padding:5px 9px;background:#000}
+nav{position:sticky;top:0;background:#0d1117ee;backdrop-filter:blur(8px);border-bottom:1px solid var(--line);z-index:5}
+nav .wrap{display:flex;gap:22px;padding:12px 24px;overflow-x:auto}
+nav a{color:var(--muted);font-size:.9rem;white-space:nowrap}nav a:hover{color:var(--red);text-decoration:none}
+section{padding:54px 0 8px}
+h2{font-size:1.5rem;margin:0 0 18px;padding-bottom:10px;border-bottom:1px solid var(--line)}
+h2::before{content:"> ";color:var(--red)}
+p{margin:0 0 14px}
+ul.focus{padding-left:20px}ul.focus li{margin-bottom:8px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+.chip{background:var(--card);border:1px solid var(--line);color:var(--text);padding:6px 14px;border-radius:999px;font:inherit;font-size:.88rem;cursor:pointer;transition:.15s}
+.chip:hover{border-color:var(--red)}
+.chip.on{background:var(--red);border-color:var(--red);color:#1a0a0a;font-weight:700}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:16px}
+.proj{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;display:flex;flex-direction:column;transition:.15s}
+.proj:hover{border-color:var(--red);transform:translateY(-2px)}
+.proj.hide{display:none}
+.proj h3{margin:0 0 8px;font-size:1.05rem}
+.proj p{color:#c9d1d9;font-size:.93rem;flex:1}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.tag{font-size:.74rem;background:#6e768140;border-radius:6px;padding:2px 8px}
+.proj .more{display:none;border-top:1px dashed var(--line);margin-top:12px;padding-top:10px;color:var(--muted);font-size:.88rem}
+.proj.open .more{display:block}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:14px}
+.toggle{background:none;border:0;color:var(--muted);cursor:pointer;font:inherit;font-size:.85rem;padding:0}
+.toggle:hover{color:var(--red)}
+.stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px}
+.box h3{margin:0 0 10px;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+.contact{display:flex;flex-wrap:wrap;gap:12px}
+.btn{border:1px solid var(--line);background:var(--card);color:var(--text);padding:10px 18px;border-radius:8px;font-weight:600}
+.btn:hover{border-color:var(--red);text-decoration:none;color:var(--red)}
+footer{margin-top:64px;border-top:1px solid var(--line);padding:26px 0;color:var(--muted);font-size:.88rem;text-align:center}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Yhasmin S.</h1>
+    <p class="sub">Desenvolvimento · Testes · Segurança de IA</p>
+    <div class="typing mono" aria-live="polite"><span id="type"></span><span class="cursor">&nbsp;</span></div>
+    <div class="badges">
+      <span class="badge"><span>STATUS</span><b>ESTAGIANDO</b></span>
+      <span class="badge"><span>STACK</span><b>PYTHON &amp; JAVA</b></span>
+      <span class="badge"><span>LOC</span><b>FORTALEZA CE</b></span>
+      <span class="badge"><span>UECE</span><b>CIÊNCIA DA COMPUTAÇÃO</b></span>
+    </div>
+  </div>
+</header>
+
+<nav><div class="wrap">
+  <a href="#sobre">Sobre</a><a href="#foco">Foco atual</a><a href="#projetos">Projetos</a><a href="#stack">Stack</a><a href="#contato">Contato</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="sobre">
+  <h2>Sobre mim</h2>
+  <p>Estudante de <b>Ciência da Computação na UECE</b> e <b>estagiária no GESAD</b> (Grupo de Engenharia de Software e Sistemas Distribuídos). Programo em <b>Python</b> e <b>Java</b>, automatizo <b>testes</b> e pesquiso <b>segurança de agentes de IA</b>.</p>
+  <p>Já passei por <b>monitoria</b> na UECE, <b>pesquisa</b> com LLMs aplicados à segurança e projetos <b>full stack</b> e <b>mobile</b>.</p>
+  <p>Gosto de construir, testar e achar o ponto onde as coisas quebram.</p>
+</section>
+
+<section id="foco">
+  <h2>Foco atual</h2>
+  <ul class="focus">
+    <li><b>Testes automatizados:</b> cenários end to end com Playwright e pytest, com evidências por passo e CI no GitHub Actions.</li>
+    <li><b>Segurança de agentes de IA:</b> análise estática de workflows n8n para achar caminhos de valores escolhidos pelo modelo até operações sensíveis.</li>
+    <li><b>LLMs na prática:</b> RAG e modelos de linguagem para gerar relatórios de teste e casos de teste de segurança.</li>
+    <li><b>Desenvolvimento full stack:</b> Java e Spring Boot com React e TypeScript, e Android com Kotlin.</li>
+  </ul>
+</section>
+
+<section id="projetos">
+  <h2>Projetos</h2>
+  <div class="chips" id="chips" role="group" aria-label="Filtrar por stack"></div>
+  <div class="grid" id="grid"></div>
+</section>
+
+<section id="stack">
+  <h2>Stack e ferramentas</h2>
+  <div class="stack">
+    <div class="box"><h3>Linguagens</h3>Python, Java, Kotlin, TypeScript, C, SQL</div>
+    <div class="box"><h3>Backend</h3>Spring Boot, Django, JWT</div>
+    <div class="box"><h3>Web</h3>React, Next.js, Tailwind</div>
+    <div class="box"><h3>Mobile</h3>Android, Jetpack Compose, Room</div>
+    <div class="box"><h3>Testes</h3>Playwright, pytest, GitHub Actions</div>
+    <div class="box"><h3>IA</h3>LLMs, RAG, segurança de agentes</div>
+    <div class="box"><h3>Ferramentas</h3>Git, Docker, Maven, SQLite, Linux</div>
+  </div>
+</section>
+
+<section id="contato">
+  <h2>Contato</h2>
+  <div class="contact">
+    <a class="btn" href="https://github.com/yhsww">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/yhasmin-s">LinkedIn</a>
+  </div>
+</section>
+
+</main>
+
+<footer><div class="wrap">UECE · Universidade Estadual do Ceará · Fortaleza, CE</div></footer>
+
+<script>
+const projects=[
+ {n:"Clínica Médica",u:"clinica-medica",d:"Sistema web de clínica: agendamento com lista de espera, prontuários, contas e login JWT.",t:["Java","Spring Boot","JWT","React","TypeScript"],f:["Java","Web"],m:"Regras de negócio: limite diário por especialidade, fila de espera promovida ao cancelar, cobrança com planos e uma avaliação por consulta realizada. Orientação a objetos com herança e polimorfismo."},
+ {n:"Juice Shop Scenario Runner",u:"juice-shop-scenario-runner",d:"Automação de 140 cenários no OWASP Juice Shop, com evidência por passo e relatório gerado por LLM.",t:["Python","Playwright","pytest","Docker"],f:["Python","Testes","IA"],m:"Captura de tela, HAR e chamadas de API por passo, com senhas e tokens mascarados. O resultado do teste vem da execução, não do modelo."},
+ {n:"n8n LLM Containment",u:"n8n-llm-containment",d:"Análise estática de workflows n8n que encontra caminhos de valores da IA até operações sensíveis.",t:["Python","Análise estática","Segurança de IA"],f:["Python","IA"],m:"Ferramenta só com biblioteca padrão do Python. Lê o workflow exportado em JSON, localiza os campos preenchidos pelo modelo e gera regras de contenção verificáveis."},
+ {n:"SAST + LLM",u:"sast-llm",d:"Transforma achados de SAST em casos de teste de segurança, comparando prompt direto e RAG.",t:["Python","RAG","LLM","SonarQube"],f:["Python","IA","Testes"],m:"Compara três estratégias: LLM direto, RAG com CWE e OWASP WSTG, e RAG com contexto do código-fonte."},
+ {n:"Controle de Gastos",u:"controle-de-gastos-android",d:"App Android de controle de gastos, feito com spec-driven development.",t:["Kotlin","Jetpack Compose","Room","MVVM"],f:["Mobile"],m:"Requisitos, design e tarefas escritos antes do código, com um commit por tarefa e testes unitários no CI."},
+ {n:"Juice Shop Review",u:"juice-shop-review",d:"Site de revisão cega dos cenários de teste, com dois avaliadores e relatório de concordância.",t:["Python","Django","SQLite"],f:["Python","Web","Testes"],m:"Dois avaliadores independentes, moderação lado a lado, trilha de auditoria somente de inclusão e relatórios em PDF e CSV."},
+ {n:"Portfolio Contabilidade",u:"portfolio-contabilidade",d:"Site institucional responsivo para escritório de contabilidade, com dados fictícios.",t:["Next.js","React","Tailwind"],f:["Web"],m:"Projeto de portfólio de front-end, com layout responsivo."}
+];
+const filters=["Todos","Java","Python","Web","Mobile","Testes","IA"];
+const chips=document.getElementById("chips"),grid=document.getElementById("grid");
+filters.forEach((f,i)=>{const b=document.createElement("button");b.className="chip"+(i?"":" on");b.textContent=f;b.onclick=()=>{[...chips.children].forEach(c=>c.classList.toggle("on",c===b));[...grid.children].forEach(c=>c.classList.toggle("hide",f!=="Todos"&&!c.dataset.f.split(",").includes(f)))};chips.appendChild(b)});
+projects.forEach(p=>{const c=document.createElement("article");c.className="proj";c.dataset.f=p.f.join(",");
+ c.innerHTML=`<h3>${p.n}</h3><p>${p.d}</p><div class="tags">${p.t.map(x=>`<span class="tag mono">${x}</span>`).join("")}</div><div class="more">${p.m}</div><div class="row"><button class="toggle">Ver detalhes ▾</button><a href="https://github.com/yhsww/${p.u}">Repositório →</a></div>`;
+ c.querySelector(".toggle").onclick=e=>{c.classList.toggle("open");e.target.textContent=c.classList.contains("open")?"Ocultar ▴":"Ver detalhes ▾"};
+ grid.appendChild(c)});
+// texto digitando
+const lines=["yhsww@uece:~$ whoami","Estudante de CC na UECE","yhsww@uece:~$ ls --stack","python/  java/  kotlin/  react/","Testes, backend e segurança de IA"];
+const el=document.getElementById("type");let li=0,ci=0,del=false;
+if(matchMedia("(prefers-reduced-motion:reduce)").matches){el.textContent=lines[1]}else{(function tick(){const s=lines[li];el.textContent=s.slice(0,ci);
+ if(!del&&ci<s.length){ci++;setTimeout(tick,60)}else if(!del){del=true;setTimeout(tick,1100)}else if(ci>0){ci--;setTimeout(tick,28)}else{del=false;li=(li+1)%lines.length;setTimeout(tick,300)}})()}
+</script>
+</body>
+</html>
